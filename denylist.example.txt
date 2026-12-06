@@ -1,0 +1,5 @@
+# One case-insensitive regular expression per line. Blank lines and lines
+# starting with # are ignored. Keep your real denylist OUTSIDE the repo.
+acme-corp
+internal\.example\.test
+\bproject-bluebird\b

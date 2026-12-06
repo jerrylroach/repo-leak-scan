@@ -1,0 +1,4 @@
+# Detector regex sources and self-test samples necessarily contain the
+# patterns they look for (home-path prefixes, key headers, and so on).
+src/repo_leak_scan/detectors.py
+src/repo_leak_scan/selftest.py
